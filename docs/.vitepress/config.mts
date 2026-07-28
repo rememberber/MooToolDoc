@@ -4,7 +4,8 @@ import {defineConfig} from 'vitepress'
 export default defineConfig({
     base: '/',
     head: [
-        ['link', {rel: 'icon', href: '/favicon.ico'}]
+        ['link', {rel: 'icon', href: '/favicon.ico'}],
+        ['script', {src: '/language-switch.js'}]
     ],
     locales: {
         root: {
