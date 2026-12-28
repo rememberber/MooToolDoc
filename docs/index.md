@@ -5,7 +5,7 @@ description: "Format, inspect, organize and automate local workflows with indepe
 hero:
   name: MooTool
   text: "Your everyday desktop developer tools."
-  tagline: "Format, inspect, organize and automate local workflows with independent Classic, Electron and Tauri editions."
+  tagline: "Handy desktop toolset for developers"
   image:
     src: /logo/logo-256.png
     alt: MooTool

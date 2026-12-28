@@ -5,7 +5,7 @@ description: "在独立的 Classic、Electron 与 Tauri 版本中，格式化、
 hero:
   name: MooTool
   text: "开发者常备桌面小工具"
-  tagline: "在独立的 Classic、Electron 与 Tauri 版本中，格式化、检查、整理并复用本地工作流。"
+  tagline: "Handy desktop toolset for developers"
   image:
     src: /logo/logo-256.png
     alt: MooTool

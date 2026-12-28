@@ -5,7 +5,7 @@ description: "Classic、Electron、Tauri の独立した版でローカル処理
 hero:
   name: MooTool
   text: "開発者向けデスクトップツールセット"
-  tagline: "Classic、Electron、Tauri の独立した版でローカル処理を整形・確認・整理・再利用。"
+  tagline: "Handy desktop toolset for developers"
   image:
     src: /logo/logo-256.png
     alt: MooTool
