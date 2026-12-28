@@ -5,14 +5,14 @@ layout: home
 hero:
   name: "MooTool"
   text: "All-in-One Developer Toolbox"
-  tagline: Handy desktop toolset for developers
+  tagline: "Choose Classic, Electron, Tauri or another edition for your workflow."
   image: /logo/logo-256.png
   actions:
     - theme: brand
-      text: Download Now
-      link: https://github.com/rememberber/MooTool/releases
+      text: Choose & download
+      link: /overview
     - theme: alt
-      text: Feature Map
+      text: Classic features
       link: /function-map
 
 features:
@@ -43,7 +43,7 @@ features:
   - title: QR Code
     icon:
       src: /icon/QRcode.svg
-    details: Generate and parse QR codes.<br/>Automatically saves history.
+    details: Generate and parse QR codes; history behavior depends on the edition.
   - title: Crypto / Random
     icon:
       src: /icon/method.svg
@@ -67,7 +67,7 @@ features:
   - title: Translation
     icon:
       src: /icon/translate.svg
-    details: Uses Google Translate API with automatic language detection.
+    details: Translation tools; providers and availability depend on the edition.
   - title: Cron
     icon:
       src: /icon/schedule.svg
@@ -76,7 +76,7 @@ features:
     icon:
       src: /icon/reg.svg
     details: Regular expression parsing, validation, and matching.<br/>Supports common regex patterns and favorites.
-  - title: Java
+  - title: Java / Groovy (Classic)
     icon:
       src: /icon/java.svg
     details: Interpret and execute Java and Groovy code.
@@ -87,11 +87,11 @@ features:
   - title: PDF
     icon:
       src: /icon/pdf.svg
-    details: PDF file merging and splitting.
+    details: PDF tools; Next editions also offer page organization.
   - title: Environment Variables
     icon:
       src: /icon/fx.svg
-    details: View system and Java environment variables.
+    details: View environment variables; privacy and masking depend on the edition.
   - title: Config Converter
     icon:
       src: /icon/suffix-yml.svg

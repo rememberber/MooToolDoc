@@ -17,7 +17,7 @@ export default defineConfig({
                 siteTitle: 'MooTool',
                 nav: [
                     {text: 'Home', link: '/'},
-                    {text: 'Docs', link: '/function-map'},
+                    {text: 'Docs', link: '/overview'},
                     {text: 'Changelog', link: 'https://github.com/rememberber/MooTool/releases'}
                 ],
                 sidebar: [
@@ -25,13 +25,13 @@ export default defineConfig({
                         text: 'The Handiest All-in-One Toolbox',
                         items: [
                             {text: 'Overview', link: '/overview'},
-                            {text: 'Feature Map', link: '/function-map'}
+                            {text: 'Classic Feature Map', link: '/function-map'}
                         ]
                     }
                 ],
                 returnToTopLabel: 'Back to top',
                 footer: {
-                    message: 'Released under the MIT License.',
+                    message: 'Desktop product license: see the MooTool source repository.',
                     copyright: 'Copyright © 2024-present RememBerBer'
                 }
             }
@@ -46,21 +46,21 @@ export default defineConfig({
                 siteTitle: 'MooTool',
                 nav: [
                     {text: '首页', link: '/zh/'},
-                    {text: '文档', link: '/zh/function-map'},
+                    {text: '文档', link: '/zh/overview'},
                     {text: '更新日志', link: 'https://github.com/rememberber/MooTool/releases'}
                 ],
                 sidebar: [
                     {
                         text: '最趁手的All-in-One工具箱',
                         items: [
-                            {text: 'Overview', link: '/zh/overview'},
-                            {text: '功能地图', link: '/zh/function-map'}
+                            {text: '版本概览', link: '/zh/overview'},
+                            {text: 'Classic 功能地图', link: '/zh/function-map'}
                         ]
                     }
                 ],
                 returnToTopLabel: '返回顶部',
                 footer: {
-                    message: 'Released under the MIT License.',
+                    message: '桌面产品许可见 MooTool 源码仓库。',
                     copyright: 'Copyright © 2024-present RememBerBer'
                 }
             }
@@ -75,7 +75,7 @@ export default defineConfig({
                 siteTitle: 'MooTool',
                 nav: [
                     {text: 'ホーム', link: '/ja/'},
-                    {text: 'ドキュメント', link: '/ja/function-map'},
+                    {text: 'ドキュメント', link: '/ja/overview'},
                     {text: '更新履歴', link: 'https://github.com/rememberber/MooTool/releases'}
                 ],
                 sidebar: [
@@ -83,13 +83,13 @@ export default defineConfig({
                         text: '最も便利なオールインワンツールボックス',
                         items: [
                             {text: '概要', link: '/ja/overview'},
-                            {text: '機能マップ', link: '/ja/function-map'}
+                            {text: 'Classic 機能マップ', link: '/ja/function-map'}
                         ]
                     }
                 ],
                 returnToTopLabel: 'トップに戻る',
                 footer: {
-                    message: 'Released under the MIT License.',
+                    message: 'デスクトップ製品のライセンスは MooTool ソースリポジトリを参照。',
                     copyright: 'Copyright © 2024-present RememBerBer'
                 }
             }

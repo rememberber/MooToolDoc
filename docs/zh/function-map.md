@@ -1,4 +1,7 @@
-# MooTool全功能地图
+# MooTool Classic 功能地图
+
+本页描述历史 Java / Swing 工具集，不代表每个独立版本的功能覆盖一致。当前稳定版、安装更新指引及 Next 新能力见 [版本概览](/zh/overview)。Classic 2.0.1 保留原有界面，并优化稳定性与安全性。
+
 ## 随手记
 ### 多语言语法高亮支持
 - markdown

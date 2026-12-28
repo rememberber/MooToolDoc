@@ -5,14 +5,14 @@ layout: home
 hero:
   name: "MooTool"
   text: "開発者向けデスクトップツールセット"
-  tagline: Handy desktop toolset for developers
+  tagline: "Classic、Electron、Tauri など、用途に合うデスクトップ版を選択。"
   image: /logo/logo-256.png
   actions:
     - theme: brand
-      text: 今すぐダウンロード
-      link: https://github.com/rememberber/MooTool/releases
+      text: エディションを選んでダウンロード
+      link: /ja/overview
     - theme: alt
-      text: 機能マップ
+      text: Classic 機能マップ
       link: /ja/function-map
 
 features:
@@ -43,7 +43,7 @@ features:
   - title: QRコード
     icon:
       src: /icon/QRcode.svg
-    details: QRコードの生成と解析。<br/>履歴を自動保存。
+    details: QRコード生成と解析。履歴の扱いはエディションによって異なります。
   - title: 暗号化/ランダム
     icon:
       src: /icon/method.svg
@@ -67,7 +67,7 @@ features:
   - title: 翻訳
     icon:
       src: /icon/translate.svg
-    details: Google翻訳APIを使用。言語の自動検出に対応。
+    details: 翻訳ツール。サービスと利用条件はエディションによって異なります。
   - title: Cron
     icon:
       src: /icon/schedule.svg
@@ -76,7 +76,7 @@ features:
     icon:
       src: /icon/reg.svg
     details: 正規表現の解析、検証、マッチング。<br/>一般的な正規表現とお気に入りに対応。
-  - title: Java
+  - title: Java / Groovy（Classic）
     icon:
       src: /icon/java.svg
     details: JavaとGroovyコードの解釈実行。
@@ -87,11 +87,11 @@ features:
   - title: PDF
     icon:
       src: /icon/pdf.svg
-    details: PDFファイルの結合・分割。
+    details: PDF 結合・分割。Next 版ではページ整理にも対応。
   - title: 環境変数
     icon:
       src: /icon/fx.svg
-    details: システムとJavaの環境変数の表示。
+    details: 環境変数の表示。プライバシーとマスク処理は版によって異なります。
   - title: 設定ファイル変換
     icon:
       src: /icon/suffix-yml.svg

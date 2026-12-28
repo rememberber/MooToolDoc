@@ -5,14 +5,14 @@ layout: home
 hero:
   name: "MooTool"
   text: "开发者常备桌面小工具"
-  tagline: Handy desktop toolset for developers
+  tagline: "Classic、Electron、Tauri 等独立产品线，按需选择适合你的桌面工具箱。"
   image: /logo/logo-256.png
   actions:
     - theme: brand
-      text: 立即下载
-      link: https://github.com/rememberber/MooTool/releases
+      text: 选择版本并下载
+      link: /zh/overview
     - theme: alt
-      text: 功能地图
+      text: Classic 功能地图
       link: /zh/function-map
 
 features:
@@ -43,7 +43,7 @@ features:
   - title: 二维码
     icon:
       src: /icon/QRcode.svg
-    details: 生成和解析二维码。<br/>自动保存历史记录。
+    details: 生成和解析二维码；历史记录策略因版本而异。
   - title: 加解密/随机
     icon:
       src: /icon/method.svg
@@ -67,7 +67,7 @@ features:
   - title: 翻译
     icon:
       src: /icon/translate.svg
-    details: 使用谷歌翻译API，支持自动检测语言
+    details: 翻译工具；服务商与可用性因版本而异。
   - title: Cron
     icon:
       src: /icon/schedule.svg
@@ -76,7 +76,7 @@ features:
     icon:
       src: /icon/reg.svg
     details: 正则表达式解析、校验、匹配等。<br/>支持常用的正则表达式。<br/>支持收藏。
-  - title: Java
+  - title: Java / Groovy（Classic）
     icon:
       src: /icon/java.svg
     details: Java和Groovy代码的解释执行。
@@ -87,11 +87,11 @@ features:
   - title: PDF
     icon:
       src: /icon/pdf.svg
-    details: PDF文件的合并、拆分等。
+    details: PDF 合并、拆分等；Next 版另有页面整理。
   - title: 环境变量
     icon:
       src: /icon/fx.svg
-    details: 系统和Java环境变量的查看。
+    details: 查看环境变量；隐私与遮蔽策略因版本而异。
   - title: 配置文件转换
     icon:
       src: /icon/suffix-yml.svg
