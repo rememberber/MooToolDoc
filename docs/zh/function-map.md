@@ -1,8 +1,13 @@
+---
+title: "MooTool Classic 功能地图"
+description: "哪个版本适合我？"
+---
+
 # MooTool Classic 功能地图
 
 本页描述历史 Java / Swing 工具集，不代表每个独立版本的功能覆盖一致。当前稳定版、安装更新指引及 Next 新能力见 [版本概览](/zh/overview)。Classic 2.0.1 保留原有界面，并优化稳定性与安全性。
 
-## 随手记
+## 随手记 {#quick-notes}
 ### 多语言语法高亮支持
 - markdown
 - java
@@ -91,7 +96,7 @@
 - 按行Z->A排序
 - 按拼音排序
 
-## 时间转换
+## 时间转换 {#time}
 ### 时间戳转换
 - 时间->时间戳(毫秒)
 - 时间戳(毫秒)->时间
@@ -100,7 +105,7 @@
 ### 历史记录
 ### 大屏时钟
 
-## JSON
+## JSON {#json}
 ### JSON格式化
 ### JSON压缩
 ### 导出/批量导出，查找
@@ -115,29 +120,29 @@
 ### 通过JsonPath获取JSON数据
 ### 可视化获取JsonPath
 
-## 翻译
+## 翻译 {#translation}
 ### 中英互译
 ### 自动检测语言
 
-## Host
+## Host {#hosts}
 ### Host格式化/语法高亮
 ### 本机Host管理/查看
 ### Host导入/导出
 
-## HTTP
+## HTTP {#http}
 ### HTTP请求，支持GET/POST/PUT/DELETE/HEAD/PATCH/OPTIONS
 ### HTTP Header/Body格式化
 ### 请求管理
 ### 请求历史记录
 
-## 编码转换
+## 编码转换 {#encoding}
 ### Native->Unicode
 ### Unicode->Native
 ### URL编码/解码
 ### Native->十六进制
 ### 十六进制->Native
 
-## 二维码
+## 二维码 {#qrcode}
 ### 二维码生成
 - 尺寸自定义
 - 纠错等级自定义
@@ -145,7 +150,7 @@
 ### 二维码解析
 ### 历史记录
 
-## 加解密/随机
+## 加解密/随机 {#crypto}
 ### 对称加密/解密
 - AES
 - DES
@@ -163,7 +168,7 @@
 ### 随机生成只包含数字/字母/数字字母的字符串，位数自定义
 ### 随机生成复杂密码，位数自定义
 
-## 计算
+## 计算 {#calculator}
 ### 四则运算
 ### 进制转换
 ### 最大公约数
@@ -171,7 +176,7 @@
 ### 排列组合数
 ### 历史记录
 
-## 网络
+## 网络 {#network}
 ### IP查询
 ### 域名查询
 ### netstat
@@ -179,7 +184,7 @@
 ### ipv4-Long互相转换
 ### 刷新DNS
 
-## 调色板
+## 调色板 {#color}
 ### 主题颜色/标准颜色
 ### 屏幕取色器
 ### 自由选色
@@ -187,14 +192,14 @@
 ### 颜色收藏
 ### 颜色混合计算（TODO）
 
-## 图片助手
+## 图片助手 {#image}
 ### 本地图床
 ### 图片Base64编码/解码
 ### 图片压缩（TODO）
 ### 图片加水印（TODO）
 ### 图片OCR识别（TODO）
 
-## Cron
+## Cron {#cron}
 ### Cron表达式生成
 ### Cron表达式解析
 ### Cron表达式校验
@@ -202,39 +207,39 @@
 ### Cron表达式历史记录（TODO）
 ### 常用Cron表达式
 
-## 正则
+## 正则 {#regex}
 ### 正则表达式匹配测试
 ### 收藏正则表达式
 ### 常用正则表达式
 
-## Java
+## Java {#java}
 ### Java/groovy代码格式化、高亮
 ### Java/groovy代码解释执行
 
-## 格式化
+## 格式化 {#format}
 ### Nginx配置文件格式化
 ### XML格式化
 ### HTML格式化
 ### Java格式化
 
-## PDF
+## PDF {#pdf}
 ### PDF拆分
 ### PDF合并
 
-## 环境变量
+## 环境变量 {#environment}
 ### 系统环境变量
 ### Java环境变量
 
-## 配置文件转换
+## 配置文件转换 {#config}
 ### Properties->YAML
 ### YAML->Properties
 ### JSON->YAML（TODO）
 ### YAML->JSON（TODO）
 
-## 文本对比
+## 文本对比 {#diff}
 ### 并排对比
 ### 统一差异
 ### 复制差异
 
-##
-![MooToolMap.png](/img/MooToolMap.png)
+## Classic 历史截图 {#classic-screenshots}
+[→ 界面速览](/zh/gallery#classic-screenshots)

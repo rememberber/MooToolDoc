@@ -1,0 +1,170 @@
+{
+  "repository": "https://github.com/rememberber/MooTool",
+  "editions": [
+    {
+      "id": "electron",
+      "version": "1.5.1",
+      "tag": "next-electron-v1.5.1",
+      "channel": "stable",
+      "sourcePath": "next",
+      "downloads": [
+        {
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "DMG",
+          "file": "MooTool-Next-Electron-1.5.1-mac-arm64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x64",
+          "kind": "DMG",
+          "file": "MooTool-Next-Electron-1.5.1-mac-x64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "EXE",
+          "file": "MooTool-Next-Electron-1.5.1-win-x64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "Portable",
+          "file": "MooTool-Next-Electron-1.5.1-win-x64-portable.exe"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "DEB",
+          "file": "MooTool-Next-Electron-1.5.1-linux-x64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "AppImage",
+          "file": "MooTool-Next-Electron-1.5.1-linux-x64.AppImage"
+        }
+      ]
+    },
+    {
+      "id": "tauri",
+      "version": "1.1.0",
+      "tag": "next-tauri-v1.1.0",
+      "channel": "stable",
+      "sourcePath": "next-tauri",
+      "downloads": [
+        {
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "DMG",
+          "file": "MooTool-Next-Tauri-1.1.0-mac-arm64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x64",
+          "kind": "DMG",
+          "file": "MooTool-Next-Tauri-1.1.0-mac-x64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "EXE",
+          "file": "MooTool-Next-Tauri-1.1.0-win-x64-setup.exe"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "DEB",
+          "file": "MooTool-Next-Tauri-1.1.0-linux-x64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "AppImage",
+          "file": "MooTool-Next-Tauri-1.1.0-linux-x64.AppImage"
+        }
+      ]
+    },
+    {
+      "id": "classic",
+      "version": "2.0.1",
+      "tag": "v2.0.1",
+      "channel": "stable",
+      "sourcePath": "",
+      "downloads": [
+        {
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "DMG",
+          "file": "MooTool-2.0.1-mac-apple-silicon.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x64",
+          "kind": "DMG",
+          "file": "MooTool-2.0.1-mac-intel.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "EXE",
+          "file": "MooTool-2.0.1-windows-x64.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "MSI",
+          "file": "MooTool-2.0.1-windows-x64.msi"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "DEB",
+          "file": "MooTool-2.0.1-linux-x64.deb"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "RPM",
+          "file": "MooTool-2.0.1-linux-x64-64.rpm"
+        }
+      ]
+    },
+    {
+      "id": "native",
+      "version": "0.8.0",
+      "tag": "next-macos-native-v0.8.0",
+      "channel": "preview",
+      "sourcePath": "next-macos-native",
+      "downloads": [
+        {
+          "platform": "macos",
+          "arch": "universal",
+          "kind": "DMG",
+          "file": "MooTool-Next-macOS-Native-0.8.0-mac-universal.dmg"
+        }
+      ]
+    },
+    {
+      "id": "flutter",
+      "version": "0.1.0",
+      "channel": "development",
+      "sourcePath": "next-flutter",
+      "downloads": []
+    },
+    {
+      "id": "compose",
+      "version": "0.1.0",
+      "channel": "development",
+      "sourcePath": "next-compose",
+      "downloads": []
+    },
+    {
+      "id": "fx",
+      "version": "0.1.0-SNAPSHOT",
+      "channel": "development",
+      "sourcePath": "next-fx",
+      "downloads": []
+    }
+  ]
+}

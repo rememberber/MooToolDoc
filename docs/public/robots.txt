@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mootool.luoboduner.com/sitemap.xml

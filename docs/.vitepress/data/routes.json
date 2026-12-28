@@ -1,0 +1,17 @@
+{
+  "locales": ["en", "zh", "ja"],
+  "routes": ["/", "/overview", "/function-map", "/guide/install", "/guide/text", "/guide/http", "/guide/files", "/guide/privacy", "/guide/ai", "/changelog", "/gallery"],
+  "anchorAliases": {
+    "/overview": {
+      "install-and-update-safely": "install",
+      "安装与安全更新": "install",
+      "インストールと安全な更新": "install",
+      "what-is-different": "differences",
+      "各版本有什么不同": "differences",
+      "各エディションの違い": "differences",
+      "historical-classic-screenshots": "classic-screenshots",
+      "classic-历史界面截图": "classic-screenshots",
+      "classic-の過去の画面例": "classic-screenshots"
+    }
+  }
+}

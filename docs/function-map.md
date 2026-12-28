@@ -1,8 +1,13 @@
+---
+title: "MooTool Classic feature map"
+description: "Which one fits me?"
+---
+
 # MooTool Classic feature map
 
 This map describes the historical Java / Swing tool set, not identical feature coverage across every edition. For the current stable products, install/update guidance and new Next features, see the [edition overview](/overview). The Classic 2.0.1 release retains the original UI while improving reliability and security.
 
-## Quick Notes
+## Quick Notes {#quick-notes}
 ### Multi-language Syntax Highlighting
 - markdown
 - java
@@ -91,7 +96,7 @@ This map describes the historical Java / Swing tool set, not identical feature c
 - Sort Lines Z→A
 - Sort by Pinyin
 
-## Time Converter
+## Time Converter {#time}
 ### Timestamp Conversion
 - Time → Timestamp (milliseconds)
 - Timestamp (milliseconds) → Time
@@ -100,7 +105,7 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### History
 ### Large Screen Clock
 
-## JSON
+## JSON {#json}
 ### JSON Formatting
 ### JSON Compression
 ### Export/Batch Export, Search
@@ -115,29 +120,29 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### Get JSON Data via JsonPath
 ### Visual JsonPath Selection
 
-## Translation
+## Translation {#translation}
 ### Chinese-English Translation
 ### Auto Language Detection
 
-## Host
+## Host {#hosts}
 ### Host Formatting/Syntax Highlighting
 ### Local Host Management/View
 ### Host Import/Export
 
-## HTTP
+## HTTP {#http}
 ### HTTP Requests, supporting GET/POST/PUT/DELETE/HEAD/PATCH/OPTIONS
 ### HTTP Header/Body Formatting
 ### Request Management
 ### Request History
 
-## Encoding
+## Encoding {#encoding}
 ### Native → Unicode
 ### Unicode → Native
 ### URL Encode/Decode
 ### Native → Hexadecimal
 ### Hexadecimal → Native
 
-## QR Code
+## QR Code {#qrcode}
 ### QR Code Generation
 - Custom Size
 - Custom Error Correction Level
@@ -145,7 +150,7 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### QR Code Parsing
 ### History
 
-## Crypto / Random
+## Crypto / Random {#crypto}
 ### Symmetric Encryption/Decryption
 - AES
 - DES
@@ -163,7 +168,7 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### Random String Generation (digits/letters/custom, custom length)
 ### Random Complex Password Generation (custom length)
 
-## Calculator
+## Calculator {#calculator}
 ### Arithmetic
 ### Base Conversion
 ### Greatest Common Divisor
@@ -171,7 +176,7 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### Permutations and Combinations
 ### History
 
-## Network
+## Network {#network}
 ### IP Lookup
 ### Domain Lookup
 ### netstat
@@ -179,7 +184,7 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### IPv4-Long Conversion
 ### DNS Refresh
 
-## Color Board
+## Color Board {#color}
 ### Theme Colors/Standard Colors
 ### Screen Color Picker
 ### Free Color Selection
@@ -187,14 +192,14 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### Color Favorites
 ### Color Mix Calculation (TODO)
 
-## Image Helper
+## Image Helper {#image}
 ### Local Image Hosting
 ### Image Base64 Encode/Decode
 ### Image Compression (TODO)
 ### Image Watermark (TODO)
 ### Image OCR (TODO)
 
-## Cron
+## Cron {#cron}
 ### Cron Expression Generation
 ### Cron Expression Parsing
 ### Cron Expression Validation
@@ -202,39 +207,39 @@ This map describes the historical Java / Swing tool set, not identical feature c
 ### Cron Expression History (TODO)
 ### Common Cron Expressions
 
-## Regex
+## Regex {#regex}
 ### Regex Match Testing
 ### Favorite Regex Patterns
 ### Common Regex Patterns
 
-## Java
+## Java {#java}
 ### Java/Groovy Code Formatting and Highlighting
 ### Java/Groovy Code Interpretation and Execution
 
-## Formatter
+## Formatter {#format}
 ### Nginx Config File Formatting
 ### XML Formatting
 ### HTML Formatting
 ### Java Formatting
 
-## PDF
+## PDF {#pdf}
 ### PDF Split
 ### PDF Merge
 
-## Environment Variables
+## Environment Variables {#environment}
 ### System Environment Variables
 ### Java Environment Variables
 
-## Config Converter
+## Config Converter {#config}
 ### Properties → YAML
 ### YAML → Properties
 ### JSON → YAML (TODO)
 ### YAML → JSON (TODO)
 
-## Text Diff
+## Text Diff {#diff}
 ### Side-by-Side Comparison
 ### Unified Diff
 ### Copy Differences
 
-##
-![MooToolMap.png](/img/MooToolMap.png)
+## Historical Classic gallery {#classic-screenshots}
+[→ Gallery](/gallery#classic-screenshots)

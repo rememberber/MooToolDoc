@@ -1,10 +1,13 @@
 {
   "devDependencies": {
-    "vitepress": "^1.5.0"
+    "vitepress": "1.6.3"
   },
   "scripts": {
     "docs:dev": "vitepress dev docs",
     "docs:build": "vitepress build docs",
-    "docs:preview": "vitepress preview docs"
+    "docs:preview": "vitepress preview docs",
+    "docs:check": "node --test scripts/test-language-routing.mjs && node scripts/validate-docs.mjs",
+    "docs:verify": "npm run docs:check && npm run docs:build && node scripts/validate-docs.mjs --dist",
+    "docs:verify-public": "node scripts/validate-docs.mjs --verify-public"
   }
 }
