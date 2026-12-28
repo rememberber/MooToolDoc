@@ -30,6 +30,8 @@ jobs:
       - name: Validate docs and production build
         run: npm run docs:verify
       - name: Validate published release assets
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
         run: npm run docs:verify-public
       - name: Setup Pages
         if: github.event_name != 'pull_request'
