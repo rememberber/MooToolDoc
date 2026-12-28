@@ -48,8 +48,8 @@
     },
     {
       "id": "tauri",
-      "version": "1.1.1",
-      "tag": "next-tauri-v1.1.1",
+      "version": "1.2.0",
+      "tag": "next-tauri-v1.2.0",
       "channel": "stable",
       "sourcePath": "next-tauri",
       "downloads": [
@@ -57,31 +57,31 @@
           "platform": "macos",
           "arch": "arm64",
           "kind": "DMG",
-          "file": "MooTool-Next-Tauri-1.1.1-mac-arm64.dmg"
+          "file": "MooTool-Next-Tauri-1.2.0-mac-arm64.dmg"
         },
         {
           "platform": "macos",
           "arch": "x64",
           "kind": "DMG",
-          "file": "MooTool-Next-Tauri-1.1.1-mac-x64.dmg"
+          "file": "MooTool-Next-Tauri-1.2.0-mac-x64.dmg"
         },
         {
           "platform": "windows",
           "arch": "x64",
           "kind": "EXE",
-          "file": "MooTool-Next-Tauri-1.1.1-win-x64-setup.exe"
+          "file": "MooTool-Next-Tauri-1.2.0-win-x64-setup.exe"
         },
         {
           "platform": "linux",
           "arch": "x64",
           "kind": "DEB",
-          "file": "MooTool-Next-Tauri-1.1.1-linux-x64.deb"
+          "file": "MooTool-Next-Tauri-1.2.0-linux-x64.deb"
         },
         {
           "platform": "linux",
           "arch": "x64",
           "kind": "AppImage",
-          "file": "MooTool-Next-Tauri-1.1.1-linux-x64.AppImage"
+          "file": "MooTool-Next-Tauri-1.2.0-linux-x64.AppImage"
         }
       ]
     },
