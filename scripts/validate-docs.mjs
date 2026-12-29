@@ -10,7 +10,7 @@ const routing = JSON.parse(await read('docs/.vitepress/data/routes.json'))
 const site = 'https://mootool.luoboduner.com'
 assert.equal(registry.repository,'https://github.com/rememberber/MooTool')
 assert.deepEqual(routing.locales,['en','zh','ja'])
-assert.deepEqual(registry.editions.filter(e=>e.channel==='stable').map(e=>e.id),['electron','tauri','cpui','classic'])
+assert.deepEqual(registry.editions.filter(e=>e.channel==='stable').map(e=>e.id),['electron','tauri','cpui','flutter','classic'])
 const names=new Set(),tags=new Set()
 for(const edition of registry.editions){
   assert.match(edition.id,/^[a-z]+$/); assert(!names.has(edition.id)); names.add(edition.id)
@@ -27,8 +27,8 @@ for(const edition of registry.editions){
     assert(['DMG','EXE','Portable','Portable ZIP','MSI','DEB','RPM','AppImage'].includes(asset.kind))
     assert.match(asset.file,/^[a-zA-Z0-9._-]+$/);assert(asset.file.includes('-'+edition.version+'-'))
     assert(!files.has(asset.file));files.add(asset.file)
-    const cpuiPortable = edition.id==='cpui' && asset.platform==='windows' && asset.arch==='x64' && asset.kind==='Portable ZIP' && asset.file===`mootool-next-cpui-${edition.version}-windows-x64-portable.zip`
-    assert(cpuiPortable || (!/\.sig$|\.zip$|\.tar\.gz$/.test(asset.file) && asset.kind!=='Portable ZIP'),'Installer list must not contain updater archives or signatures')
+    const portableZip = asset.platform==='windows' && asset.arch==='x64' && asset.kind==='Portable ZIP' && ((edition.id==='cpui' && asset.file===`mootool-next-cpui-${edition.version}-windows-x64-portable.zip`) || (edition.id==='flutter' && asset.file===`MooTool-Next-Flutter-${edition.version}-win-x64-portable.zip`))
+    assert(portableZip || (!/\.sig$|\.zip$|\.tar\.gz$/.test(asset.file) && asset.kind!=='Portable ZIP'),'Installer list must not contain updater archives or signatures')
   }
 }
 assert.equal(names.size,8)

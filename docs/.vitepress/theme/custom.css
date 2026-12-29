@@ -44,6 +44,7 @@
 .moo-edition--electron { border-top: 3px solid #d4a900; }
 .moo-edition--tauri { border-top: 3px solid #779b90; }
 .moo-edition--cpui { border-top: 3px solid #9a83bb; }
+.moo-edition--flutter { border-top: 3px solid #b6a66c; }
 .moo-edition--classic { border-top: 3px solid #7d8595; }
 .moo-edition-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:5px 12px; }
 .moo-badge { font-weight: 650; color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); font-size: 12px; border-radius: 999px; padding: 2px 9px; white-space:nowrap; }

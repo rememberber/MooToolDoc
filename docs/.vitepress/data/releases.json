@@ -119,6 +119,45 @@
       ]
     },
     {
+      "id": "flutter",
+      "version": "0.6.0",
+      "channel": "stable",
+      "sourcePath": "next-flutter",
+      "downloads": [
+        {
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "DMG",
+          "file": "MooTool-Next-Flutter-0.6.0-mac-arm64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x64",
+          "kind": "DMG",
+          "file": "MooTool-Next-Flutter-0.6.0-mac-x64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "EXE",
+          "file": "MooTool-Next-Flutter-0.6.0-win-x64-setup.exe"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "Portable ZIP",
+          "file": "MooTool-Next-Flutter-0.6.0-win-x64-portable.zip"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "DEB",
+          "file": "MooTool-Next-Flutter-0.6.0-linux-x64.deb"
+        }
+      ],
+      "tag": "next-flutter-v0.6.0"
+    },
+    {
       "id": "classic",
       "version": "2.0.1",
       "tag": "v2.0.1",
@@ -177,13 +216,6 @@
           "file": "MooTool-Next-macOS-Native-0.8.0-mac-universal.dmg"
         }
       ]
-    },
-    {
-      "id": "flutter",
-      "version": "0.1.0",
-      "channel": "development",
-      "sourcePath": "next-flutter",
-      "downloads": []
     },
     {
       "id": "compose",
