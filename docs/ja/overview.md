@@ -5,7 +5,7 @@ description: "独立した安定版を比較し、対応する公式インスト
 
 # エディションを選ぶ
 
-各製品のバージョン番号は横断比較できません。以下の 5 つの安定版は独立したインストール先・データ・更新チャネルを持ち、通常は併用できます。他はプレビューまたは開発版です。
+各製品のバージョン番号は横断比較できません。以下の 6 つの安定版は独立したインストール先・データ・更新チャネルを持ち、通常は併用できます。他はプレビューまたは開発版です。
 
 <EditionChooser />
 
@@ -15,6 +15,7 @@ description: "独立した安定版を比較し、対応する公式インスト
 - **Tauri**：軽量ネイティブシェル。27 ツール、ローカルファイルの JSON・メモ、Git 同期、独立ウィンドウ、制限付きキャッシュ。 [Tauri ドキュメント](https://github.com/rememberber/MooTool/tree/master/next-tauri)。
 - **CPUI**：独立した Rust / CPUI ネイティブデスクトップツール。コンパクトな作業空間とローカルツール、専用の検証済み更新チャネルを備えます。[CPUI ドキュメント](https://github.com/rememberber/MooTool/tree/master/next-cpui)。
 - **Flutter**：26 のローカルツール、常駐 JSON・ノート、大規模文書、ローカル PDF・画像処理を備える Flutter 作業空間。[Flutter ドキュメント](https://github.com/rememberber/MooTool/tree/master/next-flutter)。
+- **macOS Native**：SwiftUI / AppKit ネイティブ作業空間、独立署名更新、Apple Silicon / Intel 別の DMG。[Native ドキュメント](https://github.com/rememberber/MooTool/tree/master/next-macos-native)。
 - **Classic**：従来の Java / Swing UI とクラシックツール。[Classic 機能マップ](/ja/function-map) を参照。独立メンテナンスのため Next と機能・データ形式が同じとは限りません。
 
 ## インストールと安全な更新 {#install}

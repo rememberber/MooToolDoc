@@ -204,16 +204,22 @@
     },
     {
       "id": "native",
-      "version": "0.8.0",
-      "tag": "next-macos-native-v0.8.0",
-      "channel": "preview",
+      "version": "1.0.0",
+      "tag": "next-macos-native-v1.0.0",
+      "channel": "stable",
       "sourcePath": "next-macos-native",
       "downloads": [
         {
           "platform": "macos",
-          "arch": "universal",
+          "arch": "arm64",
           "kind": "DMG",
-          "file": "MooTool-Next-macOS-Native-0.8.0-mac-universal.dmg"
+          "file": "MooTool-Next-macOS-Native-1.0.0-mac-arm64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x64",
+          "kind": "DMG",
+          "file": "MooTool-Next-macOS-Native-1.0.0-mac-x86_64.dmg"
         }
       ]
     },

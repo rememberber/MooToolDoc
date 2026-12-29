@@ -15,7 +15,7 @@ tauri:['27 tools, native tool windows, bounded idle view cache, private mode, an
 cpui:['Independent Rust/CPUI tools; verified downloads and confirmed macOS restart updates. Windows/Linux update manually.','独立 Rust / CPUI 工具箱，支持验证下载与确认后的 macOS 重启更新；Windows/Linux 手动更新。','独立した Rust / CPUI ツール。検証済みダウンロードと macOS の確認後再起動更新に対応。Windows/Linux は手動更新。'],
 flutter:['26 local tools, resident JSON/notes, large documents, local PDF/image tools, independent verified restart updates on supported Macs.','26 个本地工具、常驻 JSON 与随手记、大文档、本地 PDF/图像工具；支持的 Mac 可在确认后重启更新。','26 のローカルツール、常駐 JSON・ノート、大規模文書、ローカル PDF・画像ツール。対応 Mac は確認後再起動更新に対応。'],
 classic:['Original Java UI, stability and safety improvements, with verified restart updates on supported installs.','保留原 Java 界面，优化稳定性与安全性，支持相应安装方式的验证后重启更新。','従来の Java UI、安定性と安全性の改善、対応環境での検証済み再起動更新。'],
-native:['macOS 14+ preview. Native workspaces; check the release for limitations.','macOS 14+ 预发布版。原生工作区，具体限制见发行说明。','macOS 14+ プレビュー版。制限はリリースノートを確認してください。']
+native:['First stable macOS Native release. Independent signed updates; separate Apple silicon and Intel installers.','首个 macOS Native 正式版，独立签名更新，Apple 芯片与 Intel 安装包。','macOS Native の初の安定版。独立署名更新、Apple Silicon / Intel 別インストーラー。']
 }
 const published = data.editions.filter(e=>e.tag)
 </script>

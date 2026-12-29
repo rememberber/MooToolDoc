@@ -10,7 +10,7 @@ const routing = JSON.parse(await read('docs/.vitepress/data/routes.json'))
 const site = 'https://mootool.luoboduner.com'
 assert.equal(registry.repository,'https://github.com/rememberber/MooTool')
 assert.deepEqual(routing.locales,['en','zh','ja'])
-assert.deepEqual(registry.editions.filter(e=>e.channel==='stable').map(e=>e.id),['electron','tauri','cpui','flutter','classic'])
+assert.deepEqual(registry.editions.filter(e=>e.channel==='stable').map(e=>e.id),['electron','tauri','cpui','flutter','classic','native'])
 const names=new Set(),tags=new Set()
 for(const edition of registry.editions){
   assert.match(edition.id,/^[a-z]+$/); assert(!names.has(edition.id)); names.add(edition.id)
