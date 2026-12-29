@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "MooTool 开发者桌面工具箱"
-description: "在独立的 Classic、Electron 与 Tauri 版本中，格式化、检查、整理并复用本地工作流。"
+description: "MooTool 桌面工具箱：独立产品、可信下载与使用指南。"
 hero:
   name: MooTool
   text: "开发者常备桌面小工具"

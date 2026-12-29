@@ -5,7 +5,7 @@ description: "Compare independent stable desktop editions and download an offici
 
 # Choose your edition
 
-Choose a daily-driver edition rather than comparing version numbers across independent products. The three stable editions below can normally coexist; each keeps its own installation identity, data and update channel. Other editions are previews or development projects.
+Choose a daily-driver edition rather than comparing version numbers across independent products. The four stable editions below can normally coexist; each keeps its own installation identity, data and update channel. Other editions are previews or development projects.
 
 <EditionChooser />
 
@@ -13,6 +13,7 @@ Choose a daily-driver edition rather than comparing version numbers across indep
 
 - **Electron**: recommended general-purpose edition with a rich command palette, detached tool views, workflow presets and bundled AI runtime. See [Electron documentation](https://github.com/rememberber/MooTool/tree/master/next).
 - **Tauri**: lightweight native shell; 27 tools, file-based JSON/notes, Git synchronization, separate windows and bounded idle caching. See [Tauri documentation](https://github.com/rememberber/MooTool/tree/master/next-tauri).
+- **CPUI**: independent Rust/CPUI native desktop toolbox with a compact workspace, local tools and its own verified update channel. See [CPUI documentation](https://github.com/rememberber/MooTool/tree/master/next-cpui).
 - **Classic**: original Java/Swing UI and classic tool set. See the [Classic feature map](/function-map). It is independently maintained; features and storage formats need not match Next editions.
 
 ## Install and update safely {#install}

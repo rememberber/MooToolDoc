@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "MooTool 開発者ツールボックス"
-description: "Classic、Electron、Tauri の独立した版でローカル処理を整形・確認・整理・再利用。"
+description: "MooTool デスクトップツール。独立製品、検証済みダウンロードと利用ガイド。"
 hero:
   name: MooTool
   text: "開発者向けデスクトップツールセット"

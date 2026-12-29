@@ -1,7 +1,7 @@
 ---
 layout: home
 title: "MooTool Developer Toolbox"
-description: "Format, inspect, organize and automate local workflows with independent Classic, Electron and Tauri editions."
+description: "MooTool desktop tools: independent products, verified downloads and practical guides."
 hero:
   name: MooTool
   text: "Your everyday desktop developer tools."

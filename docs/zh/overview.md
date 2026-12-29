@@ -5,7 +5,7 @@ description: "对比独立桌面产品线，为当前平台选择官方安装包
 
 # 选择适合你的版本
 
-按使用场景选择，不同产品的版本号不能横向比较。以下三个稳定版可以并行安装，各自拥有安装身份、数据和更新通道；其余为预发布或开发中的产品。
+按使用场景选择，不同产品的版本号不能横向比较。以下四个稳定版可以并行安装，各自拥有安装身份、数据和更新通道；其余为预发布或开发中的产品。
 
 <EditionChooser />
 
@@ -13,6 +13,7 @@ description: "对比独立桌面产品线，为当前平台选择官方安装包
 
 - **Electron**：当前推荐的主力桌面版，提供命令面板、独立窗口、复用工作流及内置 AI 运行时。见 [Electron 产品文档](https://github.com/rememberber/MooTool/tree/master/next)。
 - **Tauri**：轻量原生外壳，27 个工具，本地文件随手记与 JSON 库、Git 同步、独立窗口和有界闲置缓存。见 [Tauri 产品文档](https://github.com/rememberber/MooTool/tree/master/next-tauri)。
+- **CPUI**：独立 Rust / CPUI 原生桌面工具箱，提供紧凑工作区、本地工具及独立可信更新通道。见 [CPUI 产品文档](https://github.com/rememberber/MooTool/tree/master/next-cpui)。
 - **Classic**：原始 Java / Swing 界面与经典工具集。见 [Classic 功能地图](/zh/function-map)。独立维护，功能与数据格式不保证同 Next 完全相同。
 
 ## 安装与安全更新 {#install}

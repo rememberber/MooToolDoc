@@ -5,7 +5,7 @@ description: "独立した安定版を比較し、対応する公式インスト
 
 # エディションを選ぶ
 
-各製品のバージョン番号は横断比較できません。以下の 3 つの安定版は独立したインストール先・データ・更新チャネルを持ち、通常は併用できます。他はプレビューまたは開発版です。
+各製品のバージョン番号は横断比較できません。以下の 4 つの安定版は独立したインストール先・データ・更新チャネルを持ち、通常は併用できます。他はプレビューまたは開発版です。
 
 <EditionChooser />
 
@@ -13,6 +13,7 @@ description: "独立した安定版を比較し、対応する公式インスト
 
 - **Electron**：推奨の総合版。コマンドパレット、独立ウィンドウ、再利用フロー、同梱 AI ランタイム。 [Electron ドキュメント](https://github.com/rememberber/MooTool/tree/master/next)。
 - **Tauri**：軽量ネイティブシェル。27 ツール、ローカルファイルの JSON・メモ、Git 同期、独立ウィンドウ、制限付きキャッシュ。 [Tauri ドキュメント](https://github.com/rememberber/MooTool/tree/master/next-tauri)。
+- **CPUI**：独立した Rust / CPUI ネイティブデスクトップツール。コンパクトな作業空間とローカルツール、専用の検証済み更新チャネルを備えます。[CPUI ドキュメント](https://github.com/rememberber/MooTool/tree/master/next-cpui)。
 - **Classic**：従来の Java / Swing UI とクラシックツール。[Classic 機能マップ](/ja/function-map) を参照。独立メンテナンスのため Next と機能・データ形式が同じとは限りません。
 
 ## インストールと安全な更新 {#install}

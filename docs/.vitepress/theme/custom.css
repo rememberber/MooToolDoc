@@ -39,10 +39,11 @@
 .moo-section-top p, .moo-gallery > p { max-width: 70ch; color: var(--vp-c-text-2); font-size: 15px; margin: 6px 0 0; }
 .moo-platform-label { font-size: 13px; font-weight: 600; display: flex; flex-direction: column; gap: 5px; color: var(--vp-c-text-2); min-width: 160px; }
 .moo-platform-label select { width: 100%; appearance: auto; padding: 9px 12px; border: 1px solid var(--vp-c-border); border-radius: 9px; background: var(--vp-c-bg); color: var(--vp-c-text-1); font: inherit; }
-.moo-edition-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; }
+.moo-edition-grid { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
 .moo-edition { display:flex; flex-direction:column; border: 1px solid var(--vp-c-divider); border-radius: 17px; padding: 19px; background: var(--vp-c-bg-soft); min-width: 0; }
 .moo-edition--electron { border-top: 3px solid #d4a900; }
 .moo-edition--tauri { border-top: 3px solid #779b90; }
+.moo-edition--cpui { border-top: 3px solid #9a83bb; }
 .moo-edition--classic { border-top: 3px solid #7d8595; }
 .moo-edition-top { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:5px 12px; }
 .moo-badge { font-weight: 650; color: var(--vp-c-brand-1); background: var(--vp-c-brand-soft); font-size: 12px; border-radius: 999px; padding: 2px 9px; white-space:nowrap; }

@@ -86,6 +86,39 @@
       ]
     },
     {
+      "id": "cpui",
+      "version": "1.0.0",
+      "tag": "next-cpui-v1.0.0",
+      "channel": "stable",
+      "sourcePath": "next-cpui",
+      "downloads": [
+        {
+          "platform": "macos",
+          "arch": "arm64",
+          "kind": "DMG",
+          "file": "mootool-next-cpui-1.0.0-macos-arm64.dmg"
+        },
+        {
+          "platform": "macos",
+          "arch": "x64",
+          "kind": "DMG",
+          "file": "mootool-next-cpui-1.0.0-macos-x64.dmg"
+        },
+        {
+          "platform": "windows",
+          "arch": "x64",
+          "kind": "Portable ZIP",
+          "file": "mootool-next-cpui-1.0.0-windows-x64-portable.zip"
+        },
+        {
+          "platform": "linux",
+          "arch": "x64",
+          "kind": "DEB",
+          "file": "mootool-next-cpui-1.0.0-linux-x64.deb"
+        }
+      ]
+    },
+    {
       "id": "classic",
       "version": "2.0.1",
       "tag": "v2.0.1",
