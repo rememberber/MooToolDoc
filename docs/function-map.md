@@ -5,7 +5,7 @@ description: "Which one fits me?"
 
 # MooTool Classic feature map
 
-This map describes the historical Java / Swing tool set, not identical feature coverage across every edition. For the current stable products, install/update guidance and new Next features, see the [edition overview](/overview). The Classic 2.0.1 release retains the original UI while improving reliability and security.
+This map describes the historical Java / Swing tool set, not identical feature coverage across every edition. For the current stable products, install/update guidance and new Next features, see the [edition overview](/overview). The Classic 2.0.2 release retains the original UI while improving reliability and security.
 
 ## Quick Notes {#quick-notes}
 ### Multi-language Syntax Highlighting
