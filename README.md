@@ -40,7 +40,7 @@ npm run docs:preview
 Version numbers and direct user-installable download filenames live only in `docs/.vitepress/data/releases.json`.
 
 - Check [official releases](https://github.com/rememberber/MooTool/releases) before making a change. Record the exact published edition tag and asset filenames; never use a mixed global “latest” tag or promote a draft/prerelease to stable.
-- The edition chooser and release page derive from this shared registry. Updater archives, metadata and signatures are not user-installable package buttons; CPUI and Flutter Windows portable ZIPs are explicit installer exceptions. Keep preview and development editions distinct.
+- The edition chooser and release page derive from this shared registry. Updater archives, metadata and signatures are not user-installable package buttons; CPUI and Flutter Windows portable ZIPs and FX Windows ZIP / Linux TAR.GZ are exact platform-specific installer exceptions. Keep preview and development editions distinct.
 - Run both checks after updating a release. Do not assume supported architecture or asset availability across products.
 
 ## Documentation maintenance / 文档维护
